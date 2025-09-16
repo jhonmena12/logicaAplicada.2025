@@ -1,0 +1,1 @@
+# logicaAplicada.2025
